@@ -1,0 +1,6 @@
+{
+  "name": "Smart Study Planner",
+  "description": "AI-powered educational productivity platform with personalized study schedules, assignment tracking, flashcards, AI note summarizer, Pomodoro timer, performance analytics, and AI tutor.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
